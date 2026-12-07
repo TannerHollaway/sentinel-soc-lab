@@ -3,7 +3,7 @@
 
 ## Overview
 
-This project extends my on-prem Active Directory lab (`holl.domain`) into Microsoft's cloud security stack. I ship endpoint and identity telemetry into **Microsoft Sentinel**, re-run the **same attack chain from my [Splunk lab](https://github.com/TannerHollaway/Settinup-Up-Splunk-and-Simulating-attacks)** (Part 5 of the series: recon, Kerberoasting, privilege creep, PsExec lateral movement), and detect it in **KQL**.
+This project extends my on-prem Active Directory lab (`holl.domain`) into Microsoft's cloud security stack. I ship endpoint and identity telemetry into **Microsoft Sentinel**, re-run the **same attack chain from my [Splunk lab](https://github.com/TannerHollaway/Setting-Up-Splunk-and-Simulating-attacks)** (Part 5 of the series: recon, Kerberoasting, privilege creep, PsExec lateral movement), and detect it in **KQL**.
 
 **The headline:** the same attacks detected in two SIEMs — **Splunk SPL vs Sentinel KQL, side by side**
 
